@@ -1,0 +1,22 @@
+python3 -B verify.py
+Rejected missing box, invalid codes, constant and reversed decisions
+Minimum lower bounds (eta=1/4, 1/2): [0.000203941165672 +/- 4.87e-16] [0.00248121863738 +/- 9.31e-16]
+
+python3 -B polar.py
+Phase grid and Simpson, efficiency 0.25 [0.00023008158544941 +/- 4.00e-18]
+Phase grid and Simpson, efficiency 0.5 [0.0025073582859426 +/- 3.72e-17]
+
+python3 -B limit.py
+eta 0.25 scaled limit 2.6463806114
+  n=1e12   scaled -6.2397459118   amplitude allowance 3.189
+  n=1e24   scaled 2.6463717252   amplitude allowance 0.003189
+  n=1e40   scaled 2.6463806114   amplitude allowance 3.189e-7
+eta 0.5 scaled limit 2.2937480776
+  n=1e12   scaled 2.2877541593   amplitude allowance 0.11714
+  n=1e24   scaled 2.2937480716   amplitude allowance 0.00011714
+  n=1e40   scaled 2.2937480776   amplitude allowance 1.1714e-8
+eta 1 scaled limit 1.6660118495
+  n=1e12   scaled 1.6657294553   amplitude allowance 0.0360183
+  n=1e24   scaled 1.6660118492   amplitude allowance 3.60183e-5
+  n=1e40   scaled 1.6660118495   amplitude allowance 3.60183e-9
+Wrong displacement sign rejected in all nine tests.
