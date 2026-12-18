@@ -1,0 +1,16 @@
+nice -n 14 python3 -IB verify.py
+192 boxes, floors of certified bounds times 10^8: [2371096, 1819416, 1308232]
+Rejected omitted box, incorrect radial cut, poor count threshold, reversed rows
+
+python3 -B second.py
+1 2 [0.023711010734184 +/- 3.28e-16]
+2 3 [0.018194213418098 +/- 1.17e-17]
+3 4 [0.013082374314708 +/- 1.53e-16]
+192 independent tests using original pgf, Bessel functions and incomplete gamma integrals OK
+
+python3 -B scales.py
+efficiency 0.25  scaled -1.281883 -1.127144 -1.019921 -1.007255 limit -1.000000
+efficiency 0.50  scaled -0.465026 -0.100225 -0.031706 -0.009471 limit 0.000000
+efficiency 0.90  scaled -0.039303 0.314125 0.414401 0.435867 limit 0.444444
+efficiency 1.00  scaled -0.001662 0.371828 0.466753 0.492203 limit 0.500000
+2000 tied thresholds and Jensen margins checked; fixed one-click control fails
